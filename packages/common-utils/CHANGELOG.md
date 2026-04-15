@@ -1,5 +1,13 @@
 # @hyperdx/common-utils
 
+## 0.17.2
+
+### Patch Changes
+
+- 418f70c: Add Drain log template mining library (ported from browser-drain)
+- cc714f9: fix: Skip rendering empty SQL dashboard filter
+- 085f307: feat: Implement alerting for Raw SQL-based dashboard tiles
+
 ## 0.17.1
 
 ### Patch Changes

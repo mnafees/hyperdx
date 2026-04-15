@@ -1,5 +1,23 @@
 # @hyperdx/cli
 
+## 0.3.0
+
+### Minor Changes
+
+- 4dea362: **Breaking:** Replace `-s`/`--server` flag with `-a`/`--app-url` across all CLI commands (except `upload-sourcemaps`). Users should now provide the HyperDX app URL instead of the API URL — the CLI derives the API URL by appending `/api`.
+
+  - `hdx auth login` now prompts interactively for login method, app URL, and credentials (no flags required)
+  - Expired/missing sessions prompt for re-login with the last URL autofilled instead of printing an error
+  - Add URL input validation and post-login session verification
+  - Existing saved sessions are auto-migrated from `apiUrl` to `appUrl`
+
+### Patch Changes
+
+- 7a9882d: Add alerts page (Shift+A) with overview and recent trigger history
+- 418f70c: Add event pattern mining view (Shift+P) with sampled estimation and drill-down
+- fe3ab41: Add `o` keybinding to open the current trace/span in the HyperDX web app from the TUI. Deep-links to the exact view with side panel, tab, and span selection preserved. Works for both trace and log sources.
+- 07bb29e: Optimize event detail and trace waterfall queries; add trace detail page and waterfall scrolling
+
 ## 0.2.1
 
 ### Patch Changes

@@ -1,5 +1,19 @@
 # @hyperdx/api
 
+## 2.24.0
+
+### Minor Changes
+
+- 9781ae6: Add an MCP (Model Context Protocol) server to the HyperDX API, enabling AI assistants (Claude, Cursor, OpenCode, etc.) to query observability data, manage dashboards, and explore data sources directly via standardized tool calls.
+
+### Patch Changes
+
+- 085f307: feat: Implement alerting for Raw SQL-based dashboard tiles
+- Updated dependencies [418f70c]
+- Updated dependencies [cc714f9]
+- Updated dependencies [085f307]
+  - @hyperdx/common-utils@0.17.2
+
 ## 2.23.2
 
 ## 2.23.1

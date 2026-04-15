@@ -1,5 +1,21 @@
 # @hyperdx/app
 
+## 2.24.0
+
+### Minor Changes
+
+- 0bfec14: Upgrade Mantine from v7 to v9 and remove react-hook-form-mantine dependency
+
+### Patch Changes
+
+- c4a1311: fix: Fix "Copy entire row as JSON" button crashing on rows with non-string values
+- a5869f0: Dedupe source validation issue toasts so repeated source refetches update a single notification instead of stacking duplicates.
+- 085f307: feat: Implement alerting for Raw SQL-based dashboard tiles
+- Updated dependencies [418f70c]
+- Updated dependencies [cc714f9]
+- Updated dependencies [085f307]
+  - @hyperdx/common-utils@0.17.2
+
 ## 2.23.2
 
 ### Patch Changes
