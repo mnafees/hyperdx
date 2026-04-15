@@ -1,5 +1,23 @@
 # @hyperdx/otel-collector
 
+## 2.24.0
+
+### Minor Changes
+
+- 28f374e: feat: Bump OTel Collector from 0.147.0 to 0.149.0
+
+  Upgrade the OpenTelemetry Collector and all its components from v0.147.0 to
+  v0.149.0 (core providers from v1.53.0 to v1.55.0).
+
+- 28f374e: feat: Migrate OTel Collector build to use OCB (OpenTelemetry Collector Builder)
+
+  Replace the pre-built otel/opentelemetry-collector-contrib image with a custom
+  binary built via OCB. This enables adding custom receiver/processor components
+  in the future while including only the components HyperDX needs. The collector
+  version is now centralized in `.env` via `OTEL_COLLECTOR_VERSION` and
+  `OTEL_COLLECTOR_CORE_VERSION`, with `builder-config.yaml` using templatized
+  placeholders substituted at Docker build time.
+
 ## 2.23.2
 
 ## 2.23.1
